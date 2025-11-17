@@ -1,6 +1,7 @@
 # uiux-experiment6
 ### reg no : 212224230046
 ### cholimgapuram sai likitha
+```
 1. Solution Ideation: Crazy 8s for Hospital Appointment Booking
 Problem: Users struggle to book appointments quickly and efficiently in a hospital app.
 
@@ -136,3 +137,4 @@ Home
     ├── Directory
     └── Map
 This structure ensures intuitive navigation and easy access to information.
+```
